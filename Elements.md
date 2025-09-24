@@ -49,3 +49,27 @@ def __init__(self,
    rect: pygame.Rect # The Position and Size of the Text, its recommended to make width 0 to center the Text, Width is not used but height is used as the size of the font
 ):
 ```
+
+## TextEdit
+A Simple TextEdit Object without much Functionality, I plan to add a TextEditPro in the future that adds Text Selection, and moving the Caret
+
+It's Constructor looks like this:
+
+```python
+def __init__(self,
+   text: str, # The Original Text, this is Important if Update is called again the already Written Text is deleted so you should save it somewhere in the scene and set it again here
+   placeholder: str, # The Placeholder Text, this Text is just shown until you Text isnt Emtpy or the TextEdit is focused
+   font, # The name of the Font you want to use
+   rect: pygame.Rect, # The rect of the Text Edit, The Width is used here
+   can_write = None # The Method reference that has the text in it after something is written, returns false if i shouldn't be edited.
+):
+
+## UnderlinedTextEdit
+A Text Edit Too, but it works more like the way Text Edits work in games like HangMan or Wordle
+
+It's Constructor looks like:
+
+```python
+def __init__(self, text: str, line_amount: int, font, pos : Vector2i, can_write = None, centered : bool = False, skip : list[int] = []):
+```
+*Explanation Coming Soon
