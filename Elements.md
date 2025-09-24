@@ -63,7 +63,7 @@ def __init__(self,
    rect: pygame.Rect, # The rect of the Text Edit, The Width is used here
    can_write = None # The Method reference that has the text in it after something is written, returns false if i shouldn't be edited.
 ):
-
+```
 ## UnderlinedTextEdit
 A Text Edit Too, but it works more like the way Text Edits work in games like HangMan or Wordle
 
